@@ -1,0 +1,17 @@
+{
+  "name": "snake-game-oop",
+  "version": "1.0.0",
+  "description": "Snake game using HTML5 Canvas and ES6 with OOP architecture",
+  "scripts": {
+    "test": "jest",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "docx": "^9.6.1"
+  }
+}
